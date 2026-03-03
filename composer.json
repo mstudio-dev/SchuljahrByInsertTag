@@ -2,14 +2,21 @@
     "name": "mstudio-dev/schuljahr-by-insert-tag",
     "description": "Contao 5 InsertTag, der das aktuelle Schuljahr in Bayern zurückgibt.",
     "type": "contao-bundle",
+    "version": "1.0.0",
     "license": "MIT",
     "keywords": ["contao", "insert-tag", "schuljahr", "bayern"],
+    "homepage": "https://github.com/mstudio-dev/schuljahr-by-insert-tag",
     "authors": [
         {
             "name": "mstudio-dev",
-            "homepage": "https://github.com/mstudio-dev"
+            "homepage": "https://github.com/mstudio-dev",
+            "role": "Developer"
         }
     ],
+    "support": {
+        "issues": "https://github.com/mstudio-dev/schuljahr-by-insert-tag/issues",
+        "source": "https://github.com/mstudio-dev/schuljahr-by-insert-tag"
+    },
     "require": {
         "php": "^8.1",
         "contao/core-bundle": "^5.0"
